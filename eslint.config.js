@@ -57,6 +57,7 @@ export default defineConfig([
       'unused-imports': unusedImports,
     },
     rules: {
+      'prettier/prettier': ['error', { endOfLine: 'auto' }],
       'import/order': 'off',
       'css-modules/no-undef-class': 'error',
       'css-modules/no-unused-class': 'warn',
@@ -115,7 +116,7 @@ export default defineConfig([
       'import/resolver': {
         typescript: {
           alwaysTryTypes: true,
-          project: './tsconfig.json',
+          project: './tsconfig.app.json', // './tsconfig.json'
         },
       },
     },
@@ -193,7 +194,7 @@ export default defineConfig([
     settings: {
       'import/resolver': {
         typescript: {
-          project: './tsconfig.json',
+          project: './tsconfig.app.json', // './tsconfig.json'
         },
       },
     },

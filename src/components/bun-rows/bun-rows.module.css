@@ -1,0 +1,31 @@
+.section_constructor {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  align-items: center;
+  width: 580px;
+  margin-top: 20px;
+}
+
+.bun_row {
+  grid-template-columns: 1fr;
+}
+
+.constructor_element {
+  grid-column: 2 / -1;
+  width: 100%;
+}
+
+.constructor_element > :last-child,
+.bun_row > :last-child {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+}
+
+.constructor_element :global(.constructor-element__action) {
+  cursor: pointer;
+}
+
+.constructor_element :global(.constructor-element__action):hover svg path {
+  fill: var(--colors-interface-error);
+}

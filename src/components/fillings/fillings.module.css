@@ -1,0 +1,50 @@
+.drag_icon {
+  display: flex;
+  grid-column: span 1;
+  justify-content: center;
+  align-items: center;
+  cursor: grab;
+  touch-action: none;
+}
+
+.drag_icon:active {
+  cursor: grabbing;
+}
+
+.drag_icon :global(svg) {
+  width: 40px;
+  height: 40px;
+  cursor: grab;
+}
+
+.drag_icon :global(svg):hover,
+.drag_icon :global(svg):hover path {
+  fill: var(--colors-interface-success);
+}
+
+.section_constructor {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  align-items: center;
+  width: 580px;
+  margin-top: 20px;
+}
+
+.constructor_element {
+  grid-column: 2 / -1;
+  width: 100%;
+}
+
+.constructor_element > :last-child {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+}
+
+.constructor_element :global(.constructor-element__action) {
+  cursor: pointer;
+}
+
+.constructor_element :global(.constructor-element__action):hover svg path {
+  fill: var(--colors-interface-error);
+}

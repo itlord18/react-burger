@@ -1,15 +1,19 @@
 .burger_ingredients {
   display: flex;
   flex-direction: column;
-  max-width: 600px;
-  color: var(--text-primary-color);
-  font-family: 'Jet Brains Mono', serif;
+  width: 600px;
+  height: 90%;
+  overflow: hidden; /* сама секция не скроллится */
 }
 
 .menu {
   display: flex;
-  margin: 0;
-  padding: 0;
-  text-align: center;
-  list-style-type: none;
+  flex-shrink: 0; /* табы не сжимаются */
+  gap: 10px;
+}
+
+.ingredients_container {
+  flex: 1; /* занимает всё оставшееся место */
+  padding-right: 8px; /* место под скроллбар */
+  overflow: hidden auto; /* скроллится только список */
 }
