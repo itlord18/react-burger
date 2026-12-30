@@ -4,6 +4,7 @@ export default {
   ignoreFiles: ['**/fonts/', '**/images/', 'storybook-static'],
   plugins: ['stylelint-order'],
   rules: {
+    'selector-pseudo-class-no-unknown': [true, { ignorePseudoClasses: ['global'] }],
     'at-rule-empty-line-before': [
       'always',
       {

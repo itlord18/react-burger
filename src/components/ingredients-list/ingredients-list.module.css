@@ -1,0 +1,16 @@
+.ingredients {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  place-content: center center; /* центрирует всю сетку в контейнере */
+  place-items: center center; /* центрирует содержимое каждой ячейки по горизонтали и вертикали */
+  gap: 10px;
+  padding: 10px;
+  color: white;
+}
+
+.ingredients section {
+  align-items: center;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  text-align: center;
+}

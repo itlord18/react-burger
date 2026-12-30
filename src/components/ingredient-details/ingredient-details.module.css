@@ -1,0 +1,29 @@
+.image {
+  width: 480px;
+  height: 240px;
+  object-fit: contain;
+  margin-top: 16px;
+}
+
+.name {
+  margin: 16px 0 32px;
+  text-align: center;
+}
+
+.nutrition {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nutrition li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  text-align: center;
+}

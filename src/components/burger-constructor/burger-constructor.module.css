@@ -2,6 +2,30 @@
   display: flex;
   flex-direction: column;
   width: 600px;
+  height: 95%;
   padding-bottom: 20px;
   color: var(--text-primary-color);
+}
+
+.fillings_list {
+  flex: 1;
+  min-height: 0;
+  padding-right: 8px;
+  overflow: hidden auto;
+}
+
+.footer {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 24px;
+  margin-top: 20px;
+}
+
+.price {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 28px;
+  white-space: nowrap;
 }

@@ -1,0 +1,29 @@
+.number {
+  margin: 40px 0 32px;
+  font-size: 144px;
+  line-height: 1;
+  text-shadow: 0 0 30px rgb(76 60 178 / 70%);
+}
+
+.label {
+  margin: 0 0 60px;
+}
+
+.check {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 48px;
+  height: 48px;
+  margin-bottom: 60px;
+  background-color: rgb(76 60 178 / 25%);
+  border-radius: 50%;
+}
+
+.status {
+  margin: 0 0 8px;
+}
+
+.hint {
+  margin: 0;
+}
